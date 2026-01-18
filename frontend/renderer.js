@@ -2,7 +2,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const flowerImg = document.getElementById("flower");
   const button = document.getElementById("waterBtn");
   const status = document.getElementById("status");
-  const API_URL = "http://127.0.0.1:5000"; // Replace with online backend URL later
+  const API_URL = "https://flower-app-ga1y.onrender.com";
+
 
   const flowerStages = [
     "./assets/sprout.png",       // days 1-2
